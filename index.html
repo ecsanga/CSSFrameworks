@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TanzaStrike - Modern platform for building exceptional digital experiences">
+  <title>TanzaStrike | Build Something Extraordinary</title>
+  <link rel="stylesheet" href="dist/output.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body class="bg-neutral-50 text-neutral-800 antialiased">
+
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-brand-600 focus:text-white focus:rounded-lg focus:font-semibold">
+    Skip to main content
+  </a>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="fixed top-0 left-0 right-0 z-50 glass" role="banner">
+    <nav class="container-custom" aria-label="Main navigation">
+      <div class="flex items-center justify-between h-18">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2.5 group" aria-label="TanzaStrike home">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center shadow-brand transition-transform group-hover:scale-105">
+            <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <span class="text-xl font-display font-bold text-neutral-900">TanzaStrike</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <div class="hidden md:flex items-center gap-1" role="menubar">
+          <a href="#features" class="px-4 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100/80 transition-all" role="menuitem">Features</a>
+          <a href="#pricing" class="px-4 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100/80 transition-all" role="menuitem">Pricing</a>
+          <a href="#testimonials" class="px-4 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100/80 transition-all" role="menuitem">Testimonials</a>
+          <a href="#contact" class="px-4 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100/80 transition-all" role="menuitem">Contact</a>
+        </div>
+
+        <!-- Desktop CTA -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#" class="btn-ghost btn-sm">Sign In</a>
+          <a href="#" class="btn-primary btn-sm">Get Started</a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+          <svg class="w-6 h-6 text-neutral-700 menu-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg class="w-6 h-6 text-neutral-700 close-icon hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden pb-4 animate-slide-down" role="menu">
+        <div class="flex flex-col gap-1 pt-2 border-t border-neutral-200">
+          <a href="#features" class="px-4 py-3 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100 transition-all" role="menuitem">Features</a>
+          <a href="#pricing" class="px-4 py-3 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100 transition-all" role="menuitem">Pricing</a>
+          <a href="#testimonials" class="px-4 py-3 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100 transition-all" role="menuitem">Testimonials</a>
+          <a href="#contact" class="px-4 py-3 text-sm font-medium text-neutral-600 hover:text-neutral-900 rounded-lg hover:bg-neutral-100 transition-all" role="menuitem">Contact</a>
+          <div class="flex flex-col gap-2 pt-3 mt-2 border-t border-neutral-200">
+            <a href="#" class="btn-ghost btn-sm justify-center">Sign In</a>
+            <a href="#" class="btn-primary btn-sm justify-center">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- ========== HERO SECTION ========== -->
+    <section class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden" aria-labelledby="hero-heading">
+      <!-- Background decoration -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-200/30 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-accent-200/20 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-r from-brand-100/20 to-accent-100/20 rounded-full blur-3xl"></div>
+      </div>
+
+      <div class="container-custom relative">
+        <div class="max-w-4xl mx-auto text-center">
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 mb-8 animate-fade-in">
+            <span class="badge-brand">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse-slow" aria-hidden="true"></span>
+              Now in Public Beta
+            </span>
+          </div>
+
+          <!-- Heading -->
+          <h1 id="hero-heading" class="text-4xl sm:text-5xl lg:text-7xl font-display font-extrabold leading-[1.1] tracking-tight text-neutral-900 mb-6 animate-slide-up text-balance">
+            Build something
+            <span class="gradient-text"> extraordinary</span>
+          </h1>
+
+          <!-- Subheading -->
+          <p class="text-lg sm:text-xl text-neutral-500 max-w-2xl mx-auto mb-10 leading-relaxed animate-slide-up" style="animation-delay: 0.1s;">
+            The modern platform that empowers teams to design, develop, and ship beautiful products faster than ever before.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-slide-up" style="animation-delay: 0.2s;">
+            <a href="#" class="btn-primary btn-lg w-full sm:w-auto shadow-brand">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+              Start Free Trial
+            </a>
+            <a href="#features" class="btn-secondary btn-lg w-full sm:w-auto">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              Watch Demo
+            </a>
+          </div>
+
+          <!-- Trust indicators -->
+          <div class="mt-12 animate-fade-in" style="animation-delay: 0.3s;">
+            <p class="text-sm text-neutral-400 mb-4">Trusted by 10,000+ teams worldwide</p>
+            <div class="flex items-center justify-center gap-8 opacity-40 grayscale">
+              <span class="text-lg font-bold text-neutral-600">Stripe</span>
+              <span class="text-lg font-bold text-neutral-600">Vercel</span>
+              <span class="text-lg font-bold text-neutral-600">Notion</span>
+              <span class="text-lg font-bold text-neutral-600 hidden sm:inline">Linear</span>
+              <span class="text-lg font-bold text-neutral-600 hidden md:inline">Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image / Dashboard Preview -->
+        <div class="mt-16 lg:mt-24 animate-slide-up" style="animation-delay: 0.4s;">
+          <div class="relative mx-auto max-w-5xl">
+            <div class="card p-2 rounded-3xl shadow-soft-lg">
+              <div class="bg-gradient-to-br from-neutral-100 to-neutral-200 rounded-2xl aspect-video flex items-center justify-center">
+                <div class="text-center p-8">
+                  <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center shadow-brand">
+                    <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25"/>
+                    </svg>
+                  </div>
+                  <p class="text-neutral-500 font-medium">Dashboard Preview</p>
+                  <p class="text-neutral-400 text-sm mt-1">Interactive demo available after sign up</p>
+                </div>
+              </div>
+            </div>
+            <!-- Floating elements -->
+            <div class="absolute -top-4 -left-4 lg:-top-8 lg:-left-8 card p-3 lg:p-4 rounded-2xl shadow-soft animate-float" aria-hidden="true">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center">
+                  <svg class="w-5 h-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-neutral-800">Deploy Successful</p>
+                  <p class="text-xs text-neutral-400">2 seconds ago</p>
+                </div>
+              </div>
+            </div>
+            <div class="absolute -bottom-4 -right-4 lg:-bottom-8 lg:-right-8 card p-3 lg:p-4 rounded-2xl shadow-soft animate-float" style="animation-delay: 3s;" aria-hidden="true">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-brand-100 flex items-center justify-center">
+                  <svg class="w-5 h-5 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-neutral-800">+127% Growth</p>
+                  <p class="text-xs text-neutral-400">This quarter</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS SECTION ========== -->
+    <section class="py-16 border-y border-neutral-200/60 bg-white" aria-label="Key statistics">
+      <div class="container-custom">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+          <div class="text-center">
+            <p class="text-3xl lg:text-4xl font-display font-bold text-neutral-900">10K+</p>
+            <p class="text-sm text-neutral-500 mt-1">Active Teams</p>
+          </div>
+          <div class="text-center">
+            <p class="text-3xl lg:text-4xl font-display font-bold text-neutral-900">99.9%</p>
+            <p class="text-sm text-neutral-500 mt-1">Uptime SLA</p>
+          </div>
+          <div class="text-center">
+            <p class="text-3xl lg:text-4xl font-display font-bold text-neutral-900">50M+</p>
+            <p class="text-sm text-neutral-500 mt-1">API Requests/Day</p>
+          </div>
+          <div class="text-center">
+            <p class="text-3xl lg:text-4xl font-display font-bold text-neutral-900">4.9/5</p>
+            <p class="text-sm text-neutral-500 mt-1">User Rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section id="features" class="section" aria-labelledby="features-heading">
+      <div class="container-custom">
+        <!-- Section Header -->
+        <div class="max-w-2xl mx-auto text-center mb-16">
+          <span class="badge-brand mb-4 inline-block">Features</span>
+          <h2 id="features-heading" class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-neutral-900 mb-4 text-balance">
+            Everything you need to <span class="gradient-text">ship faster</span>
+          </h2>
+          <p class="text-lg text-neutral-500 leading-relaxed">
+            Powerful tools designed to streamline your workflow and help your team deliver exceptional results.
+          </p>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Feature 1 -->
+          <article class="card-hover p-8 group">
+            <div class="w-14 h-14 rounded-2xl bg-brand-50 flex items-center justify-center mb-6 group-hover:bg-brand-100 transition-colors">
+              <svg class="w-7 h-7 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Lightning Fast</h3>
+            <p class="text-neutral-500 leading-relaxed">Optimized for speed with sub-second load times. Your users will love the snappy experience.</p>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="card-hover p-8 group">
+            <div class="w-14 h-14 rounded-2xl bg-accent-50 flex items-center justify-center mb-6 group-hover:bg-accent-100 transition-colors">
+              <svg class="w-7 h-7 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Enterprise Security</h3>
+            <p class="text-neutral-500 leading-relaxed">Bank-grade encryption and SOC 2 compliance. Your data is protected with the highest standards.</p>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="card-hover p-8 group">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 flex items-center justify-center mb-6 group-hover:bg-emerald-100 transition-colors">
+              <svg class="w-7 h-7 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6.429 9.75L2.25 12l4.179 2.25m0-4.5l5.571 3 5.571-3m-11.142 0L2.25 7.5 12 2.25l9.75 5.25-4.179 2.25m0 0L12 12.75 6.429 9.75m11.142 0l4.179 2.25L12 17.25 2.25 12l4.179-2.25m11.142 0l4.179 2.25L12 22.5l-9.75-5.25 4.179-2.25"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Modular Architecture</h3>
+            <p class="text-neutral-500 leading-relaxed">Pick and choose the components you need. Scale effortlessly as your project grows.</p>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="card-hover p-8 group">
+            <div class="w-14 h-14 rounded-2xl bg-amber-50 flex items-center justify-center mb-6 group-hover:bg-amber-100 transition-colors">
+              <svg class="w-7 h-7 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Full Customization</h3>
+            <p class="text-neutral-500 leading-relaxed">Every component is fully customizable. Adapt the design to match your brand perfectly.</p>
+          </article>
+
+          <!-- Feature 5 -->
+          <article class="card-hover p-8 group">
+            <div class="w-14 h-14 rounded-2xl bg-rose-50 flex items-center justify-center mb-6 group-hover:bg-rose-100 transition-colors">
+              <svg class="w-7 h-7 text-rose-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Team Collaboration</h3>
+            <p class="text-neutral-500 leading-relaxed">Real-time collaboration with your team. Share, comment, and iterate together seamlessly.</p>
+          </article>
+
+          <!-- Feature 6 -->
+          <article class="card-hover p-8 group">
+            <div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center mb-6 group-hover:bg-cyan-100 transition-colors">
+              <svg class="w-7 h-7 text-cyan-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75L16.5 12l-2.25 2.25m-4.5 0L7.5 12l2.25-2.25M6 20.25h12A2.25 2.25 0 0020.25 18V6A2.25 2.25 0 0018 3.75H6A2.25 2.25 0 003.75 6v12A2.25 2.25 0 006 20.25z"/>
+              </svg>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Developer API</h3>
+            <p class="text-neutral-500 leading-relaxed">Comprehensive REST and GraphQL APIs. Integrate with your existing tools and workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRICING SECTION ========== -->
+    <section id="pricing" class="section bg-white" aria-labelledby="pricing-heading">
+      <div class="container-custom">
+        <!-- Section Header -->
+        <div class="max-w-2xl mx-auto text-center mb-16">
+          <span class="badge-accent mb-4 inline-block">Pricing</span>
+          <h2 id="pricing-heading" class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-neutral-900 mb-4 text-balance">
+            Simple, transparent <span class="gradient-text">pricing</span>
+          </h2>
+          <p class="text-lg text-neutral-500 leading-relaxed">
+            No hidden fees. No surprises. Choose the plan that works best for your team.
+          </p>
+        </div>
+
+        <!-- Pricing Grid -->
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <!-- Starter Plan -->
+          <article class="card p-8 flex flex-col" aria-label="Starter plan">
+            <div class="mb-6">
+              <h3 class="text-lg font-semibold text-neutral-900 mb-1">Starter</h3>
+              <p class="text-sm text-neutral-500">Perfect for small projects</p>
+            </div>
+            <div class="mb-6">
+              <span class="text-4xl font-display font-bold text-neutral-900">$0</span>
+              <span class="text-neutral-500">/month</span>
+            </div>
+            <ul class="space-y-3 mb-8 flex-grow" role="list">
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Up to 3 projects
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Basic analytics
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Community support
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                1 GB storage
+              </li>
+            </ul>
+            <a href="#" class="btn-secondary w-full justify-center">Get Started</a>
+          </article>
+
+          <!-- Pro Plan (Featured) -->
+          <article class="card p-8 flex flex-col relative border-brand-200 ring-2 ring-brand-500/20 shadow-brand" aria-label="Pro plan - most popular">
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2">
+              <span class="badge-brand text-xs px-3 py-1 shadow-sm">Most Popular</span>
+            </div>
+            <div class="mb-6">
+              <h3 class="text-lg font-semibold text-neutral-900 mb-1">Pro</h3>
+              <p class="text-sm text-neutral-500">For growing teams</p>
+            </div>
+            <div class="mb-6">
+              <span class="text-4xl font-display font-bold text-neutral-900">$29</span>
+              <span class="text-neutral-500">/month</span>
+            </div>
+            <ul class="space-y-3 mb-8 flex-grow" role="list">
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Unlimited projects
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Advanced analytics
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Priority support
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                50 GB storage
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Custom integrations
+              </li>
+            </ul>
+            <a href="#" class="btn-primary w-full justify-center shadow-brand">Get Started</a>
+          </article>
+
+          <!-- Enterprise Plan -->
+          <article class="card p-8 flex flex-col" aria-label="Enterprise plan">
+            <div class="mb-6">
+              <h3 class="text-lg font-semibold text-neutral-900 mb-1">Enterprise</h3>
+              <p class="text-sm text-neutral-500">For large organizations</p>
+            </div>
+            <div class="mb-6">
+              <span class="text-4xl font-display font-bold text-neutral-900">$99</span>
+              <span class="text-neutral-500">/month</span>
+            </div>
+            <ul class="space-y-3 mb-8 flex-grow" role="list">
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Everything in Pro
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Dedicated account manager
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                SLA guarantee
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                Unlimited storage
+              </li>
+              <li class="flex items-center gap-3 text-sm text-neutral-600">
+                <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                SSO & SAML
+              </li>
+            </ul>
+            <a href="#" class="btn-secondary w-full justify-center">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section id="testimonials" class="section" aria-labelledby="testimonials-heading">
+      <div class="container-custom">
+        <!-- Section Header -->
+        <div class="max-w-2xl mx-auto text-center mb-16">
+          <span class="badge-brand mb-4 inline-block">Testimonials</span>
+          <h2 id="testimonials-heading" class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-neutral-900 mb-4 text-balance">
+            Loved by teams <span class="gradient-text">everywhere</span>
+          </h2>
+          <p class="text-lg text-neutral-500 leading-relaxed">
+            See what our customers have to say about their experience with TanzaStrike.
+          </p>
+        </div>
+
+        <!-- Testimonials Grid -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Testimonial 1 -->
+          <blockquote class="card p-8">
+            <div class="flex items-center gap-1 mb-4" aria-label="5 out of 5 stars">
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-neutral-600 leading-relaxed mb-6">"TanzaStrike transformed our development workflow. We shipped our product 3x faster and the team couldn't be happier with the results."</p>
+            <footer class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-400 to-brand-600 flex items-center justify-center text-white font-semibold text-sm" aria-hidden="true">SK</div>
+              <div>
+                <cite class="text-sm font-semibold text-neutral-900 not-italic">Sarah Kim</cite>
+                <p class="text-xs text-neutral-500">CTO at TechFlow</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <!-- Testimonial 2 -->
+          <blockquote class="card p-8">
+            <div class="flex items-center gap-1 mb-4" aria-label="5 out of 5 stars">
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-neutral-600 leading-relaxed mb-6">"The customization options are incredible. We were able to match our brand perfectly and the responsive design works flawlessly across all devices."</p>
+            <footer class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-accent-400 to-accent-600 flex items-center justify-center text-white font-semibold text-sm" aria-hidden="true">MJ</div>
+              <div>
+                <cite class="text-sm font-semibold text-neutral-900 not-italic">Marcus Johnson</cite>
+                <p class="text-xs text-neutral-500">Lead Designer at Creative Co</p>
+              </div>
+            </footer>
+          </blockquote>
+
+          <!-- Testimonial 3 -->
+          <blockquote class="card p-8 md:col-span-2 lg:col-span-1">
+            <div class="flex items-center gap-1 mb-4" aria-label="5 out of 5 stars">
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-neutral-600 leading-relaxed mb-6">"Best investment we've made this year. The accessibility features alone saved us weeks of compliance work. Highly recommend for any team."</p>
+            <footer class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-white font-semibold text-sm" aria-hidden="true">AP</div>
+              <div>
+                <cite class="text-sm font-semibold text-neutral-900 not-italic">Aisha Patel</cite>
+                <p class="text-xs text-neutral-500">VP Engineering at ScaleUp</p>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA / NEWSLETTER SECTION ========== -->
+    <section id="contact" class="section" aria-labelledby="cta-heading">
+      <div class="container-custom">
+        <div class="relative gradient-bg rounded-3xl p-8 sm:p-12 lg:p-16 overflow-hidden">
+          <!-- Background decoration -->
+          <div class="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+            <div class="absolute -top-20 -right-20 w-64 h-64 bg-white/10 rounded-full blur-2xl"></div>
+            <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-accent-500/20 rounded-full blur-3xl"></div>
+          </div>
+
+          <div class="relative max-w-2xl mx-auto text-center">
+            <h2 id="cta-heading" class="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mb-4 text-balance">
+              Ready to get started?
+            </h2>
+            <p class="text-lg text-brand-100 mb-8 leading-relaxed">
+              Join thousands of teams already building with TanzaStrike. Start your free trial today - no credit card required.
+            </p>
+
+            <!-- Email Signup Form -->
+            <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto" aria-label="Newsletter signup">
+              <label for="email-input" class="sr-only">Email address</label>
+              <input
+                id="email-input"
+                type="email"
+                placeholder="Enter your email"
+                required
+                autocomplete="email"
+                class="flex-1 px-5 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-white/40 focus:border-transparent transition-all"
+              >
+              <button type="submit" class="px-6 py-3.5 bg-white text-brand-700 font-semibold rounded-xl hover:bg-brand-50 active:bg-brand-100 transition-all shadow-lg hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-600 whitespace-nowrap">
+                Get Started Free
+              </button>
+            </form>
+
+            <p class="mt-4 text-sm text-brand-200">
+              Free 14-day trial. No credit card required.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-neutral-900 text-neutral-400 py-16" role="contentinfo">
+    <div class="container-custom">
+      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 lg:gap-12">
+        <!-- Brand -->
+        <div class="col-span-2 lg:col-span-1">
+          <a href="#" class="flex items-center gap-2.5 mb-4" aria-label="TanzaStrike home">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center">
+              <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <span class="text-xl font-display font-bold text-white">TanzaStrike</span>
+          </a>
+          <p class="text-sm leading-relaxed mb-6">Building the future of digital experiences, one pixel at a time.</p>
+          <!-- Social links -->
+          <div class="flex items-center gap-3">
+            <a href="#" class="w-9 h-9 rounded-lg bg-neutral-800 hover:bg-neutral-700 flex items-center justify-center transition-colors" aria-label="Twitter">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/></svg>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-lg bg-neutral-800 hover:bg-neutral-700 flex items-center justify-center transition-colors" aria-label="GitHub">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-lg bg-neutral-800 hover:bg-neutral-700 flex items-center justify-center transition-colors" aria-label="LinkedIn">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product Links -->
+        <nav aria-label="Product links">
+          <h3 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Product</h3>
+          <ul class="space-y-3">
+            <li><a href="#features" class="text-sm hover:text-white transition-colors">Features</a></li>
+            <li><a href="#pricing" class="text-sm hover:text-white transition-colors">Pricing</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Integrations</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Changelog</a></li>
+          </ul>
+        </nav>
+
+        <!-- Company Links -->
+        <nav aria-label="Company links">
+          <h3 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Company</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-sm hover:text-white transition-colors">About</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Blog</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Careers</a></li>
+            <li><a href="#contact" class="text-sm hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Resources Links -->
+        <nav aria-label="Resource links">
+          <h3 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Resources</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Documentation</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Help Center</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Community</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Status</a></li>
+          </ul>
+        </nav>
+
+        <!-- Legal Links -->
+        <nav aria-label="Legal links">
+          <h3 class="text-sm font-semibold text-white mb-4 uppercase tracking-wider">Legal</h3>
+          <ul class="space-y-3">
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Privacy</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Terms</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Security</a></li>
+            <li><a href="#" class="text-sm hover:text-white transition-colors">Cookies</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="mt-12 pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-sm">&copy; 2026 TanzaStrike. All rights reserved.</p>
+        <p class="text-sm">Built with <span class="text-accent-400">TailwindCSS</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== MOBILE MENU JAVASCRIPT ========== -->
+  <script>
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = mobileMenuBtn.querySelector('.menu-icon');
+    const closeIcon = mobileMenuBtn.querySelector('.close-icon');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', !isExpanded);
+      mobileMenu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenu.classList.add('hidden');
+        menuIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+      });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
